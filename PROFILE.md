@@ -1,21 +1,25 @@
 # Hi, I'm Ahmad Arsam
 
-I study Computer Science at Parwan University in Afghanistan. I build web applications with React, PHP and SQL. I’m particularly interested in how interfaces handle different languages and how databases keep results consistent.
+I am a Computer Science student at Parwan University in Afghanistan, interested in full-stack development. I build React interfaces and PHP/Laravel applications backed by SQL. I use AI-assisted tools to help draft code, tests, and documentation, then review and verify the work myself.
 
 ## Selected work
 
-[**Developer portfolio**](https://github.com/AhmadArsam/portfolio) · React, Tailwind CSS and Vite
+[**Developer Portfolio**](https://github.com/AhmadArsam/portfolio) · Public source · React, Tailwind CSS, and Vite
 
-The site uses a single content file for project cards and navigation. The mobile menu restores keyboard focus when it closes, and the page respects reduced motion preferences.
+The portfolio is a public React/Vite site with project and skills content held in one source file. It includes keyboard-friendly navigation, escape-to-close mobile menus that restore focus, reduced-motion support, and responsive project cards.
 
-[![My portfolio on desktop](https://raw.githubusercontent.com/AhmadArsam/portfolio/main/docs/preview.jpg)](https://github.com/AhmadArsam/portfolio)
+[Live portfolio](https://portfolio-ars-cb8c.vercel.app)
 
-## Problems I’ve worked on
+## Project experience
 
-- **Booking in Dari** — I built a right-to-left form that checks local dates and time slots. I tested what happens after closing time on December 31.
-- **Product search** — I combined category and name filters in a Laravel catalog and kept both filters when moving between pages.
-- **Menu search** — I made ingredient and dish names searchable in any order, so “walnuts yogurt” and “yogurt walnuts” find the same dish.
+- **Dari table booking demo** — Built a right-to-left React form with date, evening slot, and party-size selection. The private demo validates local time and 30-day booking windows, including closing-time behavior near December 31.
+- **Laravel product catalog demo** — Built a PHP/Laravel and SQL catalog with category and name search. Filters remain active across pagination, and HTTP feature tests cover expected behavior. This source is private.
+- **Little Lemon menu demo** — Built a React/Vite menu with combined course filters and order-independent search across dish names and ingredients. The source is private.
 
-I’m open to internships and junior web development opportunities.
+These private projects are learning demos, not production-ready systems.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ahmad-arsam-849863358/)
+## Skills
+
+React, JavaScript, PHP, Laravel, SQL, MySQL, HTML, CSS, Tailwind CSS, Git, and GitHub Actions.
+
+I am open to internships and junior web development opportunities.
