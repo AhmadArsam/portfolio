@@ -66,15 +66,15 @@ export default function GitHubSection() {
                 <li className="flex items-start gap-3">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
                   <div>
-                    <p className="text-slate-200">Laravel E-commerce</p>
-                    <p className="text-xs text-slate-500">Admin · Vendor · Customer roles</p>
+                    <p className="text-slate-200">Product catalog</p>
+                    <p className="text-xs text-slate-500">Filtering · Pagination · HTTP tests</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
                   <div>
-                    <p className="text-slate-200">React fundamentals</p>
-                    <p className="text-xs text-slate-500">Components & state management</p>
+                    <p className="text-slate-200">Dari booking form</p>
+                    <p className="text-xs text-slate-500">Local dates and time slots</p>
                   </div>
                 </li>
               </ul>

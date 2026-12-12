@@ -16,8 +16,8 @@ export default function Projects() {
       >
         <SectionHeading
           label="03 — Projects"
-          title="What I'm building"
-          description="A snapshot of projects I'm working on or have completed as part of my learning path. I add new ones as I keep building."
+          title="Selected work"
+          description="Explore the source for this site and three demos I built to practice search, validation and database queries."
         />
 
         <div className="grid gap-6 md:grid-cols-2">

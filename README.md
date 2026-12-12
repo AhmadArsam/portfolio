@@ -1,16 +1,40 @@
-# React + Vite
+# Ahmad Arsam · Developer portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+I study Computer Science at Parwan University in Afghanistan. I build React interfaces and PHP applications, with a particular interest in search and right-to-left forms.
 
-Currently, two official plugins are available:
+This site presents four projects. The portfolio links to its source. Private demos are described on the page without links that would require access.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
 
-## React Compiler
+Use Node.js 24 and npm. In PowerShell, run
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```powershell
+git clone https://github.com/AhmadArsam/portfolio.git
+cd portfolio
+npm.cmd ci
+npm.cmd run dev
+```
 
-## Expanding the Oxlint configuration
+Open the local address printed by Vite. The site needs no database, API keys or environment file.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Verify a change
+
+| Command | What it checks |
+| --- | --- |
+| `npm test` | Unique identifiers, HTTPS links and private demo link policy |
+| `npm run lint` | JavaScript and JSX with Oxlint |
+| `npm run build` | Production output in `dist/` |
+| `npm run preview` | Serve the last production build locally |
+
+For a keyboard check, narrow the window, open the navigation menu and press Escape. Focus should return to the toggle. With reduced motion enabled, sections should be readable without waiting for an animation.
+
+## Source guide
+
+- [Portfolio content](src/data/portfolio.js) holds projects, navigation, skills and education.
+- [Project cards](src/components/ui/ProjectCard.jsx) render source and demo buttons only when URLs exist.
+- [Navigation](src/components/layout/Navbar.jsx) tracks the active section and manages the mobile menu.
+- [Scroll reveal](src/hooks/useScrollReveal.js) observes sections. [Styles](src/index.css) handle reduced motion and keyboard focus.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ahmad-arsam-849863358/) · [GitHub](https://github.com/AhmadArsam)

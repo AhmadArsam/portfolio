@@ -19,7 +19,7 @@ export default function Contact() {
           description="I'm open to learning opportunities, collaboration, and junior-friendly freelance projects. Feel free to reach out."
         />
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           {/* کارت اصلی تماس */}
           <div className="lg:col-span-2">
             <div className="relative overflow-hidden rounded-2xl border border-white/5 bg-gradient-to-br from-base-900/80 to-base-900/40 p-8">
@@ -100,7 +100,7 @@ export default function Contact() {
                     href={profile.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block truncate text-sm text-slate-200 hover:text-white"
+                    className="block break-all text-sm text-slate-200 hover:text-white"
                   >
                     {profile.github}
                   </a>
@@ -123,7 +123,7 @@ export default function Contact() {
                     href={profile.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block truncate text-sm text-slate-200 hover:text-white"
+                    className="block break-all text-sm text-slate-200 hover:text-white"
                   >
                     {profile.linkedin}
                   </a>

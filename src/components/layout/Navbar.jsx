@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { navLinks, profile } from "../../data/portfolio";
 
 export default function Navbar() {
@@ -25,9 +25,23 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const toggle = useRef(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const dismiss = (event) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", dismiss);
+    return () => document.removeEventListener("keydown", dismiss);
+  }, [open]);
+
   const handleClick = (id) => {
     setOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById(id)?.scrollIntoView({ behavior: "auto" });
   };
 
   return (
@@ -40,7 +54,7 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <button
-          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
           className="group flex items-center gap-2"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent font-mono text-sm font-bold text-white">
@@ -69,7 +83,10 @@ export default function Navbar() {
         </ul>
 
         <button
+          ref={toggle}
           aria-label="Toggle menu"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
           onClick={() => setOpen((v) => !v)}
           className="rounded-md p-2 text-slate-300 hover:bg-white/5 md:hidden"
         >
@@ -84,6 +101,8 @@ export default function Navbar() {
       </nav>
 
       <div
+        id="mobile-menu"
+        inert={!open}
         className={`overflow-hidden border-t border-white/5 bg-base-950/95 backdrop-blur-lg transition-[max-height] duration-300 md:hidden ${
           open ? "max-h-96" : "max-h-0"
         }`}

@@ -1,12 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 
-export default function useScrollReveal(options = {}) {
+const defaults = {};
+
+export default function useScrollReveal(options = defaults) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
+    if (!window.IntersectionObserver) {
+      el.classList.add("visible");
+      return;
+    }
 
     const observer = new IntersectionObserver(
       ([entry]) => {

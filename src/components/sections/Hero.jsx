@@ -2,7 +2,7 @@ import { profile } from "../../data/portfolio";
 
 export default function Hero() {
   const scrollTo = (id) =>
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById(id)?.scrollIntoView({ behavior: "auto" });
 
   return (
     <section
@@ -17,7 +17,7 @@ export default function Hero() {
         <div className="animate-fade-up" style={{ animationDelay: "0.05s" }}>
           <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-slate-300">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-            Available for learning opportunities
+            Open to internships
           </span>
         </div>
 
@@ -39,8 +39,7 @@ export default function Hero() {
           Computer Science student at Parwan University, focused on{" "}
           <span className="text-slate-200">Laravel</span>,{" "}
           <span className="text-slate-200">PHP</span>, and{" "}
-          <span className="text-slate-200">React</span>. I'm building real
-          projects to grow into full-stack web development.
+          <span className="text-slate-200">React</span>. I build searchable catalogs and right-to-left interfaces for Dari speakers.
         </p>
 
         <div

@@ -7,7 +7,6 @@ export const profile = {
   email: "ahmad.arsam6667@gmail.com",
   github: "https://github.com/AhmadArsam",
   linkedin: "https://www.linkedin.com/in/ahmad-arsam-849863358/",
-  resumeUrl: "[Add Resume URL]",
 };
 
 export const navLinks = [
@@ -36,26 +35,37 @@ export const skills = [
 
 export const projects = [
   {
-    id: "laravel-ecommerce",
-    title: "Laravel E-commerce",
-    description:
-      "A practice e-commerce project currently being developed with Laravel. It includes different user roles such as Admin, Vendor, and Customer. More features will be added as development continues.",
-    tech: ["Laravel", "PHP", "MySQL", "Tailwind CSS"],
-    status: "In Progress",
-    repo: "https://github.com/AhmadArsam/laravel-ecommerce",
-    demo: null,
-    highlights: ["Role-based access (Admin, Vendor, Customer)"],
+    id: "portfolio",
+    title: "Developer portfolio",
+    description: "The site you’re browsing. One content file supplies the project cards, skills and navigation.",
+    tech: ["React", "Tailwind CSS", "Vite"],
+    status: "Public source",
+    repo: "https://github.com/AhmadArsam/portfolio",
+    highlights: ["Keyboard navigation", "Reduced motion support"],
   },
   {
     id: "little-lemon-booking-form",
-    title: "Little Lemon Booking Form",
-    description:
-      "A React project created as part of my Front-End development learning path. It focuses on building an interactive booking form with React components and state management.",
-    tech: ["React", "JavaScript", "HTML5", "CSS3"],
-    status: "Completed",
-    repo: "https://github.com/[Add GitHub Username]/little-lemon-booking-form",
-    demo: null,
-    highlights: ["React form components", "State management"],
+    title: "Table booking in Dari",
+    description: "A right-to-left form for choosing a date, evening slot and party size. Guests can review a local preview without submitting personal details.",
+    tech: ["React", "JavaScript", "Node.js tests"],
+    status: "Private demo",
+    highlights: ["30-day booking window", "Local time validation"],
+  },
+  {
+    id: "laravel-ecommerce",
+    title: "Product catalog",
+    description: "Browse products priced in Afghanis. Search by name and category, then move between pages without losing either filter.",
+    tech: ["Laravel", "PHP", "SQL", "Blade"],
+    status: "Private demo",
+    highlights: ["Active products only", "HTTP feature tests"],
+  },
+  {
+    id: "little-lemon",
+    title: "Little Lemon menu",
+    description: "Filter dishes by course and search across names and ingredients. Try words in any order to narrow the results.",
+    tech: ["React", "Vite", "JavaScript"],
+    status: "Private demo",
+    highlights: ["Combined filters", "Prices stored in cents"],
   },
 ];
 
