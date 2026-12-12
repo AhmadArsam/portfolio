@@ -4,6 +4,8 @@ I study Computer Science at Parwan University in Afghanistan. I build React inte
 
 This site presents four projects. The portfolio links to its source. Private demos are described on the page without links that would require access.
 
+![Desktop view of the portfolio with project and contact navigation](docs/preview.jpg)
+
 ## Run locally
 
 Use Node.js 24 and npm. In PowerShell, run
